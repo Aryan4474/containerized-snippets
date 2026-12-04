@@ -1,0 +1,8 @@
+<%- | String $network, String $backend_image, String $frontend_image, Integer $backend_port, Integer $frontend_port | -%>
+Containerized Snippets - managed by Puppet (do not edit by hand)
+
+Network        : <%= $network %>
+Backend image  : <%= $backend_image %>
+Frontend image : <%= $frontend_image %>
+Backend URL    : http://localhost:<%= $backend_port %>
+Frontend URL   : http://localhost:<%= $frontend_port %>
